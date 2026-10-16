@@ -119,6 +119,9 @@ p { margin: 0 0 1em; }
 .grille { display: grid; gap: 22px; }
 .grille-3 { grid-template-columns: repeat(3, 1fr); }
 .grille-2 { grid-template-columns: repeat(2, 1fr); }
+.grille-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1180px) { .grille-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .grille-4 { grid-template-columns: 1fr; } }
 
 .carte {
   background: var(--blanc); border: 1px solid var(--trait); border-radius: var(--rayon);
@@ -156,6 +159,9 @@ p { margin: 0 0 1em; }
   display: grid; place-items: center; color: var(--blanc); font-family: var(--titre); font-size: 1.1rem; text-align: center; padding: 20%;
   box-shadow: var(--ombre);
 }
+.experiences { margin: -4px 0 1em; padding-left: 20px; }
+.experiences li { margin-bottom: 4px; }
+.experiences li::marker { color: var(--corail); }
 .a-completer { background: #FFF1C2; color: #5A4500 !important; border-radius: 4px; padding: 0 4px; }
 
 /* Financement */
