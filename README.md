@@ -14,8 +14,8 @@ Ouvrir `index.html` dans un navigateur suffit pour le voir.
 Tout ce qui est surligné en jaune sur le site (classe `a-completer`) :
 
 - nom et prénom de l'interprète, diplôme, parcours, expérience (section « Qui suis-je ») ;
-- numéro pour SMS / WhatsApp et adresse e-mail (section Contact) ;
-- `EMAIL_CONTACT` dans `js/main.js` : l'adresse qui reçoit les demandes du formulaire ;
+- numéro pour SMS / WhatsApp (section Contact) ;
+- l'adresse de contact est codée dans `js/main.js` (`ADRESSE_CODEE`, jamais en clair : protection contre les robots) ; la commande pour la changer est en commentaire ;
 - photo de l'interprète (remplacer le rond « Photo à venir ») ;
 - vidéo de présentation en LSF (remplacer le bloc « Présentation en LSF » par une balise `<video>`) : important pour le public sourd ;
 - mentions légales : statut, SIRET, adresse, hébergeur ;

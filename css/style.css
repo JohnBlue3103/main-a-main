@@ -186,6 +186,9 @@ p { margin: 0 0 1em; }
 .champ input:focus, .champ select:focus, .champ textarea:focus { border-color: var(--sarcelle); outline: none; box-shadow: 0 0 0 3px rgba(14,77,87,.15); }
 .formulaire .btn { margin-top: 20px; }
 .note-form { font-size: .9rem; color: var(--encre-douce); margin: 14px 0 0; }
+.piege { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.lien-bouton { background: none; border: 0; padding: 0; font: inherit; color: #FFD3B8; text-decoration: underline; cursor: pointer; }
+.moyens a { color: #FFD3B8; word-break: break-all; }
 .message-envoi { display: none; margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: #E3F2EF; color: var(--sarcelle); font-weight: 700; }
 .message-envoi.visible { display: block; }
 
