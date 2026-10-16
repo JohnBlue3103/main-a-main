@@ -5,17 +5,6 @@
 const ADRESSE_CODEE = [116,118,106,53,115,112,104,116,110,71,62,56,115,104,108,115,53,118,116,112,123];
 const adresseContact = () => ADRESSE_CODEE.slice().reverse().map((n) => String.fromCharCode(n - 7)).join('');
 
-// Bouton "Afficher l'adresse" de la section contact
-document.querySelectorAll('[data-adresse]').forEach((bouton) => {
-  bouton.addEventListener('click', () => {
-    const lien = document.createElement('a');
-    lien.href = 'mailto:' + adresseContact();
-    lien.textContent = adresseContact();
-    bouton.replaceWith(lien);
-    lien.focus();
-  });
-});
-
 const chargeLe = Date.now();
 
 // Menu mobile
