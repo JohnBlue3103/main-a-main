@@ -1,21 +1,28 @@
-# Main à Main — site vitrine
+# Main à Main — Site vitrine d'interprétariat en Langue des Signes Française (LSF)
 
-Site statique (HTML / CSS / JS, sans build) d'un interprète français / langue des signes française à Toulouse.
+Site web officiel de **Main à Main**, entreprise d'interprétariat Français ⇄ LSF basée à Toulouse, créée par **Timothy LEAL DE JESUS**.
 
-- `index.html` : accueil, prestations, déroulement, engagements, financement, présentation, contact
-- `mentions-legales.html`
-- `css/style.css`, `js/main.js` (menu mobile, formulaire qui ouvre la messagerie)
-- `assets/logo.svg`
+## Structure du site
 
-Ouvrir `index.html` dans un navigateur suffit pour le voir.
+- `index.html` : Page principale responsive et accessible (accueil, prestations, organisation, déontologie, prise en charge/financement, présentation, formulaire de contact et devis).
+- `mentions-legales.html` : Mentions légales complètes, informations sur l'entreprise (SIRET, APE, adresse), déontologie (secret professionnel art. 226-13 CP) et politique RGPD.
+- `css/style.css` : Feuille de style personnalisée, typographies accessibles (*Atkinson Hyperlegible* et *Fraunces*), design chaleureux et responsive.
+- `js/main.js` : Interactions (menu mobile, protection anti-spam du formulaire, génération de mailto, mise à jour dynamique du copyright).
+- `assets/` :
+  - `tampon-main-a-main.png` : Sceau/tampon officiel haute résolution fourni pour l'identité visuelle de l'entreprise.
+  - `tampon-rond.png` : Version détourée circulaire transparente pour l'en-tête, les badges et le favicon.
+  - `logo.svg` : Logo vectoriel des mains.
 
-## À compléter avant la mise en ligne
+## Données de l'entreprise
 
-Tout ce qui est surligné en jaune sur le site (classe `a-completer`) :
+- **Raison sociale / Enseigne :** Main à Main
+- **Interprète :** Timothy LEAL DE JESUS
+- **Activité :** Interprétation Français ⇄ Langue des Signes Française (code APE 74.30Z)
+- **SIREN :** 991 304 346
+- **SIRET :** 991 304 346 00018
+- **Contact :** Formulaire de contact / timo.leal17@gmail.com
+- **Périmètre :** Toulouse, Haute-Garonne, Occitanie et visio-interprétation à distance
 
-- nom de famille de Timothy (mentions légales) ;
-- l'adresse de contact est codée dans `js/main.js` (`ADRESSE_CODEE`, jamais en clair : protection contre les robots) ; la commande pour la changer est en commentaire ;
-- photo de l'interprète (remplacer le rond « Photo à venir ») ;
-- vidéo de présentation en LSF (remplacer le bloc « Présentation en LSF » par une balise `<video>`) : important pour le public sourd ;
-- mentions légales : statut, SIRET, adresse, hébergeur ;
-- vérifier les textes sur le financement (PCH, Agefiph) avec l'interprète.
+## Consultation locale
+
+Ouvrir directement `index.html` dans n'importe quel navigateur web moderne.
