@@ -1,6 +1,6 @@
-# Main à Main — Site vitrine d'interprétariat en Langue des Signes Française (LSF)
+# Main à Main — Site vitrine de traduction en Langue des Signes Française (LSF)
 
-Site web officiel de **Main à Main**, entreprise d'interprétariat Français ⇄ LSF basée à Toulouse, créée par **Timothy LEAL DE JESUS**.
+Site web officiel de **Main à Main**, entreprise de traduction Français ⇄ LSF basée à Toulouse, créée par **Timothy LEAL DE JESUS**.
 
 ## Structure du site
 
@@ -16,12 +16,12 @@ Site web officiel de **Main à Main**, entreprise d'interprétariat Français �
 ## Données de l'entreprise
 
 - **Raison sociale / Enseigne :** Main à Main
-- **Interprète :** Timothy LEAL DE JESUS
-- **Activité :** Interprétation Français ⇄ Langue des Signes Française (code APE 74.30Z)
+- **Traducteur :** Timothy LEAL DE JESUS
+- **Activité :** Traduction Français ⇄ Langue des Signes Française (code APE 74.30Z)
 - **SIREN :** 991 304 346
 - **SIRET :** 991 304 346 00018
 - **Contact :** Formulaire de contact / timo.leal17@gmail.com
-- **Périmètre :** Toulouse, Haute-Garonne, Occitanie et visio-interprétation à distance
+- **Périmètre :** Toulouse, Haute-Garonne, Occitanie et visio-traduction à distance
 
 ## Consultation locale
 

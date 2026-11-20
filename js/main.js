@@ -38,7 +38,7 @@ if (form) {
     if (!message.value.trim()) { message.focus(); message.reportValidity(); return; }
 
     const date = v('date') ? new Date(v('date') + 'T00:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : '';
-    const sujet = `Demande d'interprétation — ${v('type')}`;
+    const sujet = `Demande de traduction — ${v('type')}`;
     const corps = [
       `Type de demande : ${v('type')}`,
       v('nom') ? `Nom : ${v('nom')}` : null,
