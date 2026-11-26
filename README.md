@@ -12,6 +12,8 @@ Site web officiel de **Main à Main**, entreprise de traduction Français ⇄ LS
   - `tampon-main-a-main.png` : Sceau/tampon officiel haute résolution fourni pour l'identité visuelle de l'entreprise.
   - `tampon-rond.png` : Version détourée circulaire transparente pour l'en-tête, les badges et le favicon.
   - `logo.svg` : Logo vectoriel des mains.
+  - `presentation-lsf.mp4` : Vidéo de présentation de Timothy en LSF, intégrée dans la carte visuelle du hero.
+  - `poster-presentation.jpg` : Image d'aperçu affichée avant le lancement de la vidéo.
 
 ## Données de l'entreprise
 
